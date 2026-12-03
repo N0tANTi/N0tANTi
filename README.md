@@ -1,16 +1,18 @@
 <p align="center">
-  <img src="./assets/bright-wave-hero.svg" width="100%" alt="Hi, I'm 阿提 · N0tANTi" />
+  <a href="https://note.archein.site/">
+    <img src="./assets/wrapped-hero.svg" width="100%" alt="My 2026 · 阿提笔记 Wrapped Bento Card" />
+  </a>
 </p>
 
 <p align="center">
   <a href="https://note.archein.site/">
-    <img src="https://img.shields.io/badge/作品展厅-note.archein.site-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="ATELIER AI 作品展厅" />
+    <img src="https://img.shields.io/badge/作品展厅-note.archein.site-2543FF?style=for-the-badge&logo=vercel&logoColor=white" alt="ATELIER AI 作品展厅" />
   </a>
   <a href="https://www.douyin.com/user/MS4wLjABAAAA5OpdCtaQhQVxNgkldy5a3vQtL3M9ZDkiHWiAuQ6h4M-B2bXyy3axGM-Hn-BrsJ6z">
-    <img src="https://img.shields.io/badge/抖音-@阿提笔记-FB7185?style=for-the-badge&logo=tiktok&logoColor=white" alt="抖音 @阿提笔记" />
+    <img src="https://img.shields.io/badge/抖音-@阿提笔记-FF4FA3?style=for-the-badge&logo=tiktok&logoColor=0E0F12" alt="抖音 @阿提笔记" />
   </a>
   <a href="https://archein.site/">
-    <img src="https://img.shields.io/badge/个人主站-archein.site-A78BFA?style=for-the-badge&logo=safari&logoColor=white" alt="个人主站" />
+    <img src="https://img.shields.io/badge/个人主站-archein.site-FF6B1A?style=for-the-badge&logo=safari&logoColor=white" alt="个人主站" />
   </a>
 </p>
 
@@ -144,8 +146,4 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/N0tANTi/N0tANTi/output/github-contribution-grid-snake.svg" />
     <img alt="Playful Contribution Snake" src="https://raw.githubusercontent.com/N0tANTi/N0tANTi/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
-</p>
-
-<p align="center">
-  <img src="https://count.getloli.com/@N0tANTi?name=N0tANTi&theme=moebooru&padding=6&offset=0&scale=0.85&pixelated=1" alt="Moe Visitor Counter" />
 </p>
