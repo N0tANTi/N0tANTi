@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://note.archein.site/">
-    <img src="./assets/anti-wrapped-2026-v2.svg" width="100%" alt="My 2026 · ANTi Wrapped Bento Card" />
+    <img src="./assets/anti-wrapped-2026-v3.svg" width="100%" alt="My 2026 · ANTi Wrapped Bento Card" />
   </a>
 </p>
 
