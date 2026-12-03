@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="272" viewBox="0 0 1200 272" fill="none">
+  <rect x="1" y="1" width="1198" height="270" rx="12" fill="#090D16" stroke="#1E293B" stroke-width="1.5"/>
+  <!-- Left Panel: Stylized AT / Cyber Logo -->
+  <rect x="20" y="20" width="268" height="232" rx="8" fill="#0D1424" stroke="#1E293B" stroke-width="1"/>
+  <text x="154" y="76" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="700" letter-spacing="3">NEOFETCH // PROFILE</text>
+  <rect x="92" y="96" width="124" height="84" rx="6" fill="#060913" stroke="#00F0FF" stroke-opacity="0.6" stroke-width="1.5"/>
+  <text x="154" y="152" text-anchor="middle" fill="#FFFFFF" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="42" font-weight="900" letter-spacing="2">AT</text>
+  <rect x="198" y="162" width="10" height="10" rx="2" fill="#FF2E93"/>
+  <text x="154" y="208" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace,SFMono-Regular,Menlo,PingFang SC,Microsoft YaHei,monospace" font-size="13" font-weight="700">阿提 · N0tANTi</text>
+  <text x="154" y="229" text-anchor="middle" fill="#64748B" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">ATELIER AI LAB · 2026</text>
+
+  <!-- Right Panel: Terminal Specs -->
+  <text x="322" y="46" fill="#00F0FF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" font-weight="800">N0tANTi<tspan fill="#64748B">@</tspan><tspan fill="#FF2E93">note.archein.site</tspan></text>
+  <line x1="322" y1="58" x2="1164" y2="58" stroke="#1E293B" stroke-width="1.2"/>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,PingFang SC,Microsoft YaHei,monospace" font-size="13.5">
+    <text x="322" y="88"><tspan fill="#38BDF8" font-weight="700">ROLE      </tspan><tspan fill="#64748B">:: </tspan><tspan fill="#F1F5F9">AI 创意编程 &amp; 实时 3D 视觉实验者</tspan></text>
+    <text x="322" y="114"><tspan fill="#38BDF8" font-weight="700">ENGINE    </tspan><tspan fill="#64748B">:: </tspan><tspan fill="#E2E8F0">Three.js · WebGL2 / GLSL3 · WebGPU · Blender Python · Web Audio</tspan></text>
+    <text x="322" y="140"><tspan fill="#38BDF8" font-weight="700">ARCHIVE   </tspan><tspan fill="#64748B">:: </tspan><tspan fill="#7DF9FF">https://note.archein.site</tspan><tspan fill="#64748B">  (18 归档作品 / 17 在线直玩)</tspan></text>
+    <text x="322" y="166"><tspan fill="#38BDF8" font-weight="700">DOUYIN    </tspan><tspan fill="#64748B">:: </tspan><tspan fill="#FDE047">@阿提笔记</tspan><tspan fill="#64748B">  — 3D 作品实录与 AI 创作拆解</tspan></text>
+    <text x="322" y="192"><tspan fill="#38BDF8" font-weight="700">ACTIVITY  </tspan><tspan fill="#64748B">:: </tspan><tspan fill="#4ADE80">32 Public Repos</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#C084FC">1,290+ Yearly Contributions</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#F472B6">100% Code-Driven</tspan></text>
+  </g>
+
+  <!-- Color Palette Swatches (Classic neofetch strip) -->
+  <text x="322" y="236" fill="#64748B" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="700">PALETTE</text>
+  <rect x="394" y="222" width="38" height="18" rx="3" fill="#00F0FF"/>
+  <rect x="438" y="222" width="38" height="18" rx="3" fill="#3B82F6"/>
+  <rect x="482" y="222" width="38" height="18" rx="3" fill="#A855F7"/>
+  <rect x="526" y="222" width="38" height="18" rx="3" fill="#FF2E93"/>
+  <rect x="570" y="222" width="38" height="18" rx="3" fill="#FACC15"/>
+  <rect x="614" y="222" width="38" height="18" rx="3" fill="#22C55E"/>
+  <text x="1164" y="236" text-anchor="end" fill="#475569" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">UPTIME: BUILDING DAILY</text>
+</svg>

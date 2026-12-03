@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060913"/>
+      <stop offset="55%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#130B24"/>
+    </linearGradient>
+    <linearGradient id="neonLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#FF2E93"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="60" y1="120" x2="680" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="62%" stop-color="#7DF9FF"/>
+      <stop offset="100%" stop-color="#FF5CB3"/>
+    </linearGradient>
+    <pattern id="cyberGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00F0FF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="typeClip1">
+      <rect x="64" y="166" height="34" width="0">
+        <animate attributeName="width" values="0;740;740" keyTimes="0;0.38;1" dur="7s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="typeClip2">
+      <rect x="64" y="200" height="34" width="0">
+        <animate attributeName="width" values="0;0;740;740" keyTimes="0;0.38;0.74;1" dur="7s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <style>
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @keyframes scan { 0% { transform: translateY(0px); } 100% { transform: translateY(270px); } }
+      .cursor { animation: blink 1s step-end infinite; }
+      .pulse { animation: pulse 2.6s ease-in-out infinite; }
+      .scanline { animation: scan 5.5s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Obsidian Frame -->
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#cyberGrid)"/>
+  <!-- Top Neon Hairline -->
+  <rect x="14" y="1" width="1172" height="2" fill="url(#neonLine)"/>
+
+  <!-- Terminal Window Header -->
+  <rect x="1" y="3" width="1198" height="38" rx="12" fill="#0A0F1D" fill-opacity="0.9"/>
+  <line x1="1" y1="41" x2="1199" y2="41" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="28" cy="22" r="5.5" fill="#FF5F56"/>
+  <circle cx="48" cy="22" r="5.5" fill="#FFBD2E"/>
+  <circle cx="68" cy="22" r="5.5" fill="#27C93F"/>
+  <text x="600" y="26" text-anchor="middle" fill="#64748B" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="600">anti@atelier-ai: ~/3d-universe — zsh — WebGL2 // GLSL3</text>
+  <circle cx="1126" cy="22" r="4" fill="#22C55E" class="pulse"/>
+  <text x="1138" y="26" fill="#22C55E" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="700">LIVE</text>
+
+  <!-- Subtle Moving Scanline -->
+  <rect x="2" y="42" width="1196" height="2" fill="#00F0FF" fill-opacity="0.09" class="scanline"/>
+
+  <!-- Prompt & Main Display -->
+  <text x="64" y="84" fill="#00F0FF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">❯ ./boot_studio.sh --user N0tANTi --channel "@阿提笔记"</text>
+
+  <text x="64" y="144" fill="url(#titleGrad)" font-family="system-ui,-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="48" font-weight="900" letter-spacing="-0.8">N0tANTi // 阿提笔记</text>
+
+  <!-- Animated Typing Lines -->
+  <g clip-path="url(#typeClip1)">
+    <text x="64" y="190" fill="#E2E8F0" font-family="ui-monospace,SFMono-Regular,Menlo,PingFang SC,Microsoft YaHei,monospace" font-size="15" font-weight="600"><tspan fill="#FF2E93">[SYS]</tspan> AI Creative Coding · Three.js · WebGL2 / GLSL · Blender Python</text>
+  </g>
+  <g clip-path="url(#typeClip2)">
+    <text x="64" y="222" fill="#94A3B8" font-family="ui-monospace,SFMono-Regular,Menlo,PingFang SC,Microsoft YaHei,monospace" font-size="14"><tspan fill="#00F0FF">[ARC]</tspan> 18 Archived Works · 17 Browser-Playable 3D Demos · note.archein.site</text>
+  </g>
+  <rect x="64" y="246" width="10" height="18" fill="#00F0FF" class="cursor" filter="url(#glowCyan)"/>
+  <text x="82" y="260" fill="#64748B" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12">READY — CLICK ANY MODULE BELOW TO LAUNCH IN BROWSER</text>
+
+  <!-- Right Holographic Isometric Wireframe Emblem -->
+  <g transform="translate(930, 74)">
+    <!-- Outer Neon Hex -->
+    <polygon points="105,6 196,58 196,162 105,214 14,162 14,58" fill="#00F0FF" fill-opacity="0.04" stroke="#00F0FF" stroke-opacity="0.45" stroke-width="1.5"/>
+    <!-- Inner Wireframe Cube -->
+    <polygon points="105,36 168,72 168,144 105,180 42,144 42,72" fill="#FF2E93" fill-opacity="0.06" stroke="#FF2E93" stroke-opacity="0.7" stroke-width="1.5"/>
+    <line x1="105" y1="36" x2="105" y2="108" stroke="#00F0FF" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <line x1="105" y1="108" x2="168" y2="144" stroke="#00F0FF" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <line x1="105" y1="108" x2="42" y2="144" stroke="#00F0FF" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <line x1="105" y1="108" x2="105" y2="180" stroke="#A855F7" stroke-width="1.8"/>
+    <line x1="105" y1="108" x2="168" y2="72" stroke="#00F0FF" stroke-width="1.8"/>
+    <line x1="105" y1="108" x2="42" y2="72" stroke="#00F0FF" stroke-width="1.8"/>
+    <!-- Glowing Vertices -->
+    <circle cx="105" cy="36" r="4" fill="#00F0FF" filter="url(#glowCyan)"/>
+    <circle cx="168" cy="72" r="3.5" fill="#FF2E93"/>
+    <circle cx="42" cy="72" r="3.5" fill="#FF2E93"/>
+    <circle cx="105" cy="108" r="5" fill="#FFFFFF" filter="url(#glowCyan)"/>
+    <circle cx="105" cy="180" r="4" fill="#A855F7"/>
+    <text x="105" y="232" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" font-weight="700" letter-spacing="2">SHADER // ENGINE</text>
+  </g>
+</svg>
