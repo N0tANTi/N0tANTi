@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://note.archein.site/">
-    <img src="./assets/wrapped-hero.svg" width="100%" alt="My 2026 · 阿提笔记 Wrapped Bento Card" />
+    <img src="./assets/wrapped-hero.svg" width="100%" alt="My 2026 · ANTi Wrapped Bento Card" />
   </a>
 </p>
 
@@ -19,7 +19,7 @@
 <div align="center">
   <h3>
     <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="26" alt="wave" />
-    欢迎来到阿提的 3D 创意玩具箱！
+    欢迎来到 ANTi 的 3D 创意玩具箱！
     <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" width="24" alt="sparkles" />
   </h3>
   <p>
