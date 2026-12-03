@@ -15,13 +15,13 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate neon cyber contribution snake SVGs
+      - name: Generate bright playful contribution snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=00f0ff&color_dots=#ebedf0,#9be9a8,#40c463,#30a14e,#216e39
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=00f0ff&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
+            dist/github-contribution-grid-snake.svg?color_snake=fb7185&color_dots=#f1f5f9,#bae6fd,#7dd3fc,#38bdf8,#0284c7
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=fb7185&color_dots=#161b22,#0c4a6e,#0369a1,#0284c7,#38bdf8
 
       - name: Push snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
