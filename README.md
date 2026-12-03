@@ -27,7 +27,7 @@
   <tr>
     <td width="33.3%" valign="top">
       <a href="https://n0tanti.github.io/chainsaw-holo/">
-        <img src="https://note.archein.site/previews/chainsaw-holo-cover.jpg" width="100%" alt="电锯人全息闪卡" />
+        <img src="./assets/previews/chainsaw-holo-cover.jpg" width="100%" alt="电锯人全息闪卡" />
       </a>
       <br />
       <strong><a href="https://github.com/N0tANTi/chainsaw-holo">电锯人全息闪卡 · CSM HOLO</a></strong>
@@ -36,7 +36,7 @@
     </td>
     <td width="33.3%" valign="top">
       <a href="https://n0tanti.github.io/cloud-pass-ride/">
-        <img src="https://note.archein.site/previews/cloud-pass-ride-cover.jpg" width="100%" alt="云隘山道" />
+        <img src="./assets/previews/cloud-pass-ride-cover.jpg" width="100%" alt="云隘山道" />
       </a>
       <br />
       <strong><a href="https://github.com/N0tANTi/cloud-pass-ride">云隘山道 · Mist Pass</a></strong>
@@ -45,7 +45,7 @@
     </td>
     <td width="33.3%" valign="top">
       <a href="https://n0tanti.github.io/inkbound-wilderlight/">
-        <img src="https://note.archein.site/previews/inkbound-cover.jpg" width="100%" alt="墨林残枫" />
+        <img src="./assets/previews/inkbound-cover.jpg" width="100%" alt="墨林残枫" />
       </a>
       <br />
       <strong><a href="https://github.com/N0tANTi/inkbound-wilderlight">墨林残枫 · INKBOUND</a></strong>
@@ -56,7 +56,7 @@
   <tr>
     <td width="33.3%" valign="top">
       <a href="https://n0tanti.github.io/cyberpunk-2099-sandbox/?lang=zh">
-        <img src="https://note.archein.site/previews/cyberpunk-2099-cover.jpg" width="100%" alt="赛博朋克 2099" />
+        <img src="./assets/previews/cyberpunk-2099-cover.jpg" width="100%" alt="赛博朋克 2099" />
       </a>
       <br />
       <strong><a href="https://github.com/N0tANTi/cyberpunk-2099-sandbox">赛博朋克 2099 立体沙盒</a></strong>
@@ -65,7 +65,7 @@
     </td>
     <td width="33.3%" valign="top">
       <a href="https://n0tanti.github.io/monument-valley-sandbox/?lang=zh">
-        <img src="https://note.archein.site/previews/monument-valley-cover.jpg" width="100%" alt="纪念碑谷主题沙盒" />
+        <img src="./assets/previews/monument-valley-cover.jpg" width="100%" alt="纪念碑谷主题沙盒" />
       </a>
       <br />
       <strong><a href="https://github.com/N0tANTi/monument-valley-sandbox">纪念碑谷主题沙盒</a></strong>
@@ -74,7 +74,7 @@
     </td>
     <td width="33.3%" valign="top">
       <a href="https://n0tanti.github.io/shinkai-railway/">
-        <img src="https://note.archein.site/previews/shinkai-railway-cover.jpg" width="100%" alt="海风丘新海诚纸艺" />
+        <img src="./assets/previews/shinkai-railway-cover.jpg" width="100%" alt="海风丘新海诚纸艺" />
       </a>
       <br />
       <strong><a href="https://github.com/N0tANTi/shinkai-railway">海风丘 · 新海诚海滨电车纸艺</a></strong>
