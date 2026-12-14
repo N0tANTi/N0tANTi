@@ -23,8 +23,8 @@
     <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" width="24" alt="sparkles" />
   </h3>
   <p>
-    专注用 <strong>AI 协作 + 纯代码</strong> 做各种好玩的东西：浏览器直玩的 3D 沙盒、全息拆包、新海诚折纸微缩、掌机精密解剖与 Blender 短片。<br/>
-    所有 <strong>18 个作品 & 17 个在线试玩</strong> 都整理在 <a href="https://note.archein.site/"><strong>note.archein.site</strong></a>，幕后实录同步发在抖音 <a href="https://www.douyin.com/user/MS4wLjABAAAA5OpdCtaQhQVxNgkldy5a3vQtL3M9ZDkiHWiAuQ6h4M-B2bXyy3axGM-Hn-BrsJ6z"><strong>@阿提笔记</strong></a>！
+    专注用 <strong>AI 协作 + 纯代码</strong> 做各种好玩的东西：浏览器直玩的 3D 沙盒、程序化海洋生态、横版机关解谜、漫画飞行、全息闪卡、掌机精密解剖与程序动画短片。<br/>
+    全部 <strong>31 个作品 & 27 个在线试玩</strong> 都整理在 <a href="https://note.archein.site/"><strong>note.archein.site</strong></a>，幕后实录同步发在抖音 <a href="https://www.douyin.com/user/MS4wLjABAAAA5OpdCtaQhQVxNgkldy5a3vQtL3M9ZDkiHWiAuQ6h4M-B2bXyy3axGM-Hn-BrsJ6z"><strong>@阿提笔记</strong></a>！
   </p>
 </div>
 
@@ -38,6 +38,53 @@
 <table>
   <tr>
     <td width="33.3%" valign="top">
+      <a href="https://n0tanti.github.io/reef-atlas/">
+        <img src="./assets/previews/reef-atlas-cover.jpg" width="100%" alt="礁时 Ⅵ · 潮迹" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/N0tANTi/reef-atlas">🪸 礁时 Ⅵ · 潮迹</a></strong>
+      <br />
+      <sub>183 万面程序化珊瑚礁 · 双期高程测算与 32s 电影巡游 · <a href="https://n0tanti.github.io/reef-atlas/">去测算 ↗</a></sub>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://n0tanti.github.io/intertidal-waterscapes/">
+        <img src="./assets/previews/beiguang-cover.jpg" width="100%" alt="贝光 · 碧潭 · 潮生" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/N0tANTi/intertidal-waterscapes">🐚 贝光 · 碧潭 · 潮生</a></strong>
+      <br />
+      <sub>Three.js 浅水生态三部曲 · 珠母虹彩、焦散水纹与原创配乐 · <a href="https://n0tanti.github.io/intertidal-waterscapes/">去体验 ↗</a></sub>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://n0tanti.github.io/sunspan/">
+        <img src="./assets/previews/sunspan-cover.jpg" width="100%" alt="巡日桥 · Sunspan" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/N0tANTi/sunspan">🌉 巡日桥 · Sunspan</a></strong>
+      <br />
+      <sub>盐峡沙漠天文台横向机关解谜 · 扇闸手轮与原创拨弦配乐 · <a href="https://n0tanti.github.io/sunspan/">去闯关 ↗</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://n0tanti.github.io/vane-pass/">
+        <img src="./assets/previews/vane-pass-cover.jpg" width="100%" alt="赤锈矿海 · 云隙" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/N0tANTi/vane-pass">✈️ 赤锈矿海 · 云隙</a></strong>
+      <br />
+      <sub>40s 漫画描边高速飞行 + 接管驾驶 · 远雷阵雨与云隙光 · <a href="https://n0tanti.github.io/vane-pass/">去试飞 ↗</a></sub>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://n0tanti.github.io/world-turtle/">
+        <img src="./assets/previews/world-turtle-cover.jpg" width="100%" alt="负星海 · 肚皮大陆之旅" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/N0tANTi/world-turtle">🌌 负星海 · 肚皮大陆</a></strong>
+      <br />
+      <sub>36s 1080p60 跨生态连续运镜 · 雪岭火山双瀑直达星海 · <a href="https://n0tanti.github.io/world-turtle/">去观看 ↗</a></sub>
+    </td>
+    <td width="33.3%" valign="top">
       <a href="https://n0tanti.github.io/chainsaw-holo/">
         <img src="./assets/previews/chainsaw-holo-cover.jpg" width="100%" alt="电锯人全息闪卡" />
       </a>
@@ -46,69 +93,44 @@
       <br />
       <sub>拉波奇塔尾巴锯开锡纸卡包 + 4 种 WebGL2 全息工艺 · <a href="https://n0tanti.github.io/chainsaw-holo/">去抽卡 ↗</a></sub>
     </td>
-    <td width="33.3%" valign="top">
-      <a href="https://n0tanti.github.io/cloud-pass-ride/">
-        <img src="./assets/previews/cloud-pass-ride-cover.jpg" width="100%" alt="云隘山道" />
-      </a>
-      <br />
-      <strong><a href="https://github.com/N0tANTi/cloud-pass-ride">🏍️ 云隘山道 · Mist Pass</a></strong>
-      <br />
-      <sub>高山石堤摩托骑行 · 56 秒晴昼/夕照/风雨/月夜循环 · <a href="https://n0tanti.github.io/cloud-pass-ride/">去骑车 ↗</a></sub>
-    </td>
-    <td width="33.3%" valign="top">
-      <a href="https://n0tanti.github.io/inkbound-wilderlight/">
-        <img src="./assets/previews/inkbound-cover.jpg" width="100%" alt="墨林残枫" />
-      </a>
-      <br />
-      <strong><a href="https://github.com/N0tANTi/inkbound-wilderlight">🍁 墨林残枫 · INKBOUND</a></strong>
-      <br />
-      <sub>东方水墨宽银幕动作二创 · 飞白毛笔特效与五幕运镜 · <a href="https://n0tanti.github.io/inkbound-wilderlight/">去体验 ↗</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33.3%" valign="top">
-      <a href="https://n0tanti.github.io/monument-valley-sandbox/?lang=zh">
-        <img src="./assets/previews/monument-valley-cover.jpg" width="100%" alt="纪念碑谷主题沙盒" />
-      </a>
-      <br />
-      <strong><a href="https://github.com/N0tANTi/monument-valley-sandbox">🏛️ 纪念碑谷主题沙盒</a></strong>
-      <br />
-      <sub>粉彩几何圣殿 · 一键生长浮空岛与 3D 低空穿行 · <a href="https://n0tanti.github.io/monument-valley-sandbox/?lang=zh">去拼搭 ↗</a></sub>
-    </td>
-    <td width="33.3%" valign="top">
-      <a href="https://n0tanti.github.io/cyberpunk-2099-sandbox/?lang=zh">
-        <img src="./assets/previews/cyberpunk-2099-cover.jpg" width="100%" alt="赛博朋克 2099" />
-      </a>
-      <br />
-      <strong><a href="https://github.com/N0tANTi/cyberpunk-2099-sandbox">🌃 赛博朋克 2099 立体沙盒</a></strong>
-      <br />
-      <sub>22 层纯代码摩天巨城 · 深渊全息交通轨与霓虹光影 · <a href="https://n0tanti.github.io/cyberpunk-2099-sandbox/?lang=zh">去飞行 ↗</a></sub>
-    </td>
-    <td width="33.3%" valign="top">
-      <a href="https://n0tanti.github.io/shinkai-railway/">
-        <img src="./assets/previews/shinkai-railway-cover.jpg" width="100%" alt="海风丘新海诚纸艺" />
-      </a>
-      <br />
-      <strong><a href="https://github.com/N0tANTi/shinkai-railway">🚃 海风丘 · 新海诚海滨电车纸艺</a></strong>
-      <br />
-      <sub>Three.js 立体折纸微缩场景 · 四重天光与原创毛毡钢琴 · <a href="https://n0tanti.github.io/shinkai-railway/">去观看 ↗</a></sub>
-    </td>
   </tr>
 </table>
 
 <details>
-  <summary><strong>🎁 展开查看全部 18 个开源小玩具与硬件解剖图鉴</strong></summary>
+  <summary><strong>🎁 展开查看全部 31 个开源作品、硬件解剖与在线试玩图鉴</strong></summary>
   <br />
 
 | 作品 | 一句话介绍 | 直达 |
 | :--- | :--- | :--- |
-| **[switch-anatomy](https://github.com/N0tANTi/switch-anatomy)** | Nintendo Switch 三代（2017 → OLED → Switch 2）71 部件交互拆解 & 16s 短片 | [在线拆解 ↗](https://n0tanti.github.io/switch-anatomy/) |
-| **[gameboy-anatomy](https://github.com/N0tANTi/gameboy-anatomy)** | Game Boy DMG-01 经典灰 × 水晶透明壳 93 部件交互拆解 & 14s 短片 | [在线拆解 ↗](https://n0tanti.github.io/gameboy-anatomy/) |
-| **[the-last-star](https://github.com/N0tANTi/the-last-star)** | 法式水粉 Blender 59s 动画短片 + HTML5 四幕绘本交互小游戏 | [在线游玩 ↗](https://n0tanti.github.io/the-last-star/) |
-| **[the-blue-hour](https://github.com/N0tANTi/the-blue-hour)** | Three.js WebGPU / TSL 1929 装饰派爵士酒吧与摩天夜城 | [在线体验 ↗](https://n0tanti.github.io/the-blue-hour/) |
-| **[moonmere-three](https://github.com/N0tANTi/moonmere-three)** | 月沼白堡 · Three.js 平面镜像倒影月夜水园 | [在线体验 ↗](https://n0tanti.github.io/moonmere-three/) |
-| **[slackwater-fishing](https://github.com/N0tANTi/slackwater-fishing)** | RAEA + WESL 自定义水面 + Blender 资产 Windows 微缩垂钓游戏 | [查看仓库 ↗](https://github.com/N0tANTi/slackwater-fishing) |
-| **[ai-atelier-archive](https://github.com/N0tANTi/ai-atelier-archive)** | 个人全部作品、Prompt 卡片集与工程笔记总档案馆 | [note.archein.site ↗](https://note.archein.site/) |
+| **[reef-atlas](https://github.com/N0tANTi/reef-atlas)** | 礁时 Ⅵ · 潮迹 · 183 万面双期珊瑚礁高程测算与 32s 电影巡游 | [在线测算 ↗](https://n0tanti.github.io/reef-atlas/) |
+| **[tideway](https://github.com/N0tANTi/tideway)** | 潮上来信 · 切浪 · Three.js 水城竖屏冲浪 15.25s 镜像水面与海豚同游 | [在线观看 ↗](https://n0tanti.github.io/tideway/) |
+| **[world-turtle](https://github.com/N0tANTi/world-turtle)** | 负星海 · 肚皮大陆之旅 · 36s 1080p60 零资产跨生态微缩大陆 | [在线观看 ↗](https://n0tanti.github.io/world-turtle/) |
+| **[vane-pass](https://github.com/N0tANTi/vane-pass)** | 赤锈矿海 · 云隙 · 40s 漫画描边高速飞行短片与可接管驾驶试玩 | [在线试飞 ↗](https://n0tanti.github.io/vane-pass/) |
+| **[slackwater-fishing-private](https://github.com/N0tANTi/slackwater-fishing-private)** | 雪汀冬钓 · RAEA + Blender 冬季岸冰垂钓、游泳赤柴与三种冷水鱼 | [查看源码 ↗](https://github.com/N0tANTi/slackwater-fishing-private) |
+| **[sunspan](https://github.com/N0tANTi/sunspan)** | 巡日桥 · Sunspan · 盐峡沙漠天文台横向机关解谜与原创配乐 | [在线闯关 ↗](https://n0tanti.github.io/sunspan/) |
+| **[sunpost](https://github.com/N0tANTi/windward-sanctuary/tree/main/scene/sunpost)** | 折光邮路 · 兔人邮差阿提日镜折光升桥、搭渡台投递星信 | [在线试玩 ↗](https://n0tanti.github.io/windward-sanctuary/sunpost/) |
+| **[butterfly-motion](https://github.com/N0tANTi/butterfly-motion)** | 《蝴蝶》· Python + ModernGL + GLSL 34.67s 微距程序动画与三版成片 | [下载成片 ↗](https://github.com/N0tANTi/butterfly-motion/releases/tag/v1.0.0) |
+| **[intertidal-waterscapes](https://github.com/N0tANTi/intertidal-waterscapes)** | 贝光 · 珍珠湾 & 碧潭 · 溪石 & 潮生 · 浅水生态三部曲（原创合成配乐） | [贝光 ↗](https://n0tanti.github.io/intertidal-waterscapes/beiguang/) · [碧潭 ↗](https://n0tanti.github.io/intertidal-waterscapes/bitan/) |
+| **[fogford & greenway & fox-spring](https://github.com/N0tANTi/windward-sanctuary)** | 雾谷渡口 / 越过青丘 / 狐与灵泉 · 手绘与墨线可行走 3D 场景展廊 | [实验展廊 ↗](https://n0tanti.github.io/windward-sanctuary/) |
+| **[flappy-4styles](https://github.com/N0tANTi/flappy-4styles)** | Flappy Bird 四大引擎画风穿越（Python / Motion Canvas / Three.js / Blender） | [在线观看 ↗](https://n0tanti.github.io/flappy-4styles/) |
+| **[chainsaw-holo](https://github.com/N0tANTi/chainsaw-holo)** | 电锯人全息闪卡 · 拉波奇塔尾巴锯开锡纸卡包 + 4 种 WebGL2 全息工艺 | [去抽卡 ↗](https://n0tanti.github.io/chainsaw-holo/) |
+| **[shinkai-railway](https://github.com/N0tANTi/shinkai-railway)** | 海风丘 · Three.js 新海诚海滨电车纸艺微缩场景与原创毛毡钢琴 | [在线观看 ↗](https://n0tanti.github.io/shinkai-railway/) |
+| **[switch-anatomy](https://github.com/N0tANTi/switch-anatomy)** | Nintendo Switch 三代（2017 → OLED → Switch 2）71 部件交互拆解 | [在线拆解 ↗](https://n0tanti.github.io/switch-anatomy/) |
+| **[gameboy-anatomy](https://github.com/N0tANTi/gameboy-anatomy)** | Game Boy DMG-01 经典灰 × 水晶透明壳 93 部件交互拆解 | [在线拆解 ↗](https://n0tanti.github.io/gameboy-anatomy/) |
+| **[cloud-pass-ride](https://github.com/N0tANTi/cloud-pass-ride)** | 云隘山道 · Mist Pass · 高山石堤摩托骑行与 56 秒昼夜天气循环 | [去骑车 ↗](https://n0tanti.github.io/cloud-pass-ride/) |
+| **[inkbound-wilderlight](https://github.com/N0tANTi/inkbound-wilderlight)** | 墨林残枫 · INKBOUND · 东方水墨宽银幕动作二创与五幕运镜 | [在线体验 ↗](https://n0tanti.github.io/inkbound-wilderlight/) |
+| **[monument-valley-sandbox](https://github.com/N0tANTi/monument-valley-sandbox)** | 纪念碑谷主题沙盒 · 粉彩几何圣殿、一键生长浮空岛与低空穿行 | [去拼搭 ↗](https://n0tanti.github.io/monument-valley-sandbox/?lang=zh) |
+| **[cyberpunk-2099-sandbox](https://github.com/N0tANTi/cyberpunk-2099-sandbox)** | 赛博朋克 2099 立体沙盒 · 22 层纯代码摩天巨城与深渊全息交通轨 | [去飞行 ↗](https://n0tanti.github.io/cyberpunk-2099-sandbox/?lang=zh) |
+| **[the-last-star](https://github.com/N0tANTi/the-last-star)** | 最后一颗星 · 法式水粉 Blender 59s 动画短片 + 四幕绘本交互小游戏 | [在线游玩 ↗](https://n0tanti.github.io/the-last-star/) |
+| **[slackwater-fishing](https://github.com/N0tANTi/slackwater-fishing)** | 浅水垂钓 · RAEA + WESL 自定义水面 + Blender Windows 微缩垂钓游戏 | [查看仓库 ↗](https://github.com/N0tANTi/slackwater-fishing) |
+| **[moonmere-three](https://github.com/N0tANTi/moonmere-three)** | 月沼白堡 · Three.js 平面镜像倒影月夜水园与四步提示词 | [在线体验 ↗](https://n0tanti.github.io/moonmere-three/) |
+| **[the-blue-hour](https://github.com/N0tANTi/the-blue-hour)** | 月光下的夜城 · Three.js WebGPU / TSL 1929 装饰派爵士酒吧与摩天夜城 | [在线体验 ↗](https://n0tanti.github.io/the-blue-hour/) |
+| **[delivery-day-moebius](https://github.com/N0tANTi/delivery-day-moebius)** | 魔女飞行 · Moebius 清线与吉卜力风格 3D 扫帚飞行 | [在线试飞 ↗](https://n0tanti.github.io/delivery-day-moebius/) |
+| **[watercolour-walk](https://github.com/N0tANTi/watercolour-walk)** | 水彩漫开 · Three.js 宣纸铅笔线稿与脚步水彩晕染互动森林 | [在线漫步 ↗](https://n0tanti.github.io/watercolour-walk/) |
+| **[cloud-village-film](https://github.com/N0tANTi/cloud-village-film)** | 天空之城 / 云上村落 · 19s Blender 水彩程序化短片与十轮教程 | [查看仓库 ↗](https://github.com/N0tANTi/cloud-village-film) |
+| **[rain-temple-wuxia](https://github.com/N0tANTi/rain-temple-wuxia)** | 雨过山寺 · Three.js 武侠水彩互动 Demo（拨竹槽引水上色） | [在线体验 ↗](https://n0tanti.github.io/rain-temple-wuxia/) |
+| **[painted-valley-sunset](https://github.com/N0tANTi/painted-valley-sunset)** | 绿野晚霞 · Three.js WebGL2 + GLSL3 手绘动画电影风格实时探索 | [在线探索 ↗](https://n0tanti.github.io/painted-valley-sunset/) |
+| **[ai-atelier-archive](https://github.com/N0tANTi/ai-atelier-archive)** | 个人全部 31 部作品、Prompt 卡片集与工程拆解总档案馆 | [note.archein.site ↗](https://note.archein.site/) |
 
 </details>
 
