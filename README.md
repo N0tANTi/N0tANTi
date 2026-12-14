@@ -24,7 +24,7 @@
   </h3>
   <p>
     专注用 <strong>AI 协作 + 纯代码</strong> 做各种好玩的东西：浏览器直玩的 3D 沙盒、程序化海洋生态、横版机关解谜、漫画飞行、全息闪卡、掌机精密解剖与程序动画短片。<br/>
-    全部 <strong>31 个作品 & 27 个在线试玩</strong> 都整理在 <a href="https://note.archein.site/"><strong>note.archein.site</strong></a>，幕后实录同步发在抖音 <a href="https://www.douyin.com/user/MS4wLjABAAAA5OpdCtaQhQVxNgkldy5a3vQtL3M9ZDkiHWiAuQ6h4M-B2bXyy3axGM-Hn-BrsJ6z"><strong>@阿提笔记</strong></a>！
+    全部 <strong>30 个作品 & 26 个在线试玩</strong> 都整理在 <a href="https://note.archein.site/"><strong>note.archein.site</strong></a>，幕后实录同步发在抖音 <a href="https://www.douyin.com/user/MS4wLjABAAAA5OpdCtaQhQVxNgkldy5a3vQtL3M9ZDkiHWiAuQ6h4M-B2bXyy3axGM-Hn-BrsJ6z"><strong>@阿提笔记</strong></a>！
   </p>
 </div>
 
@@ -38,13 +38,13 @@
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://n0tanti.github.io/reef-atlas/">
-        <img src="./assets/previews/reef-atlas-cover.jpg" width="100%" alt="礁时 Ⅵ · 潮迹" />
+      <a href="https://n0tanti.github.io/tideway/">
+        <img src="./assets/previews/tideway-cover.jpg" width="100%" alt="潮上来信 · 切浪" />
       </a>
       <br />
-      <strong><a href="https://github.com/N0tANTi/reef-atlas">🪸 礁时 Ⅵ · 潮迹</a></strong>
+      <strong><a href="https://github.com/N0tANTi/tideway">🌊 潮上来信 · 切浪</a></strong>
       <br />
-      <sub>183 万面程序化珊瑚礁 · 双期高程测算与 32s 电影巡游 · <a href="https://n0tanti.github.io/reef-atlas/">去测算 ↗</a></sub>
+      <sub>水城竖屏冲浪 15.25s 连续镜头 · 镜像水面与海豚同游 · <a href="https://n0tanti.github.io/tideway/">去观看 ↗</a></sub>
     </td>
     <td width="33.3%" valign="top">
       <a href="https://n0tanti.github.io/intertidal-waterscapes/">
@@ -97,12 +97,11 @@
 </table>
 
 <details>
-  <summary><strong>🎁 展开查看全部 31 个开源作品、硬件解剖与在线试玩图鉴</strong></summary>
+  <summary><strong>🎁 展开查看全部 30 个开源作品、硬件解剖与在线试玩图鉴</strong></summary>
   <br />
 
 | 作品 | 一句话介绍 | 直达 |
 | :--- | :--- | :--- |
-| **[reef-atlas](https://github.com/N0tANTi/reef-atlas)** | 礁时 Ⅵ · 潮迹 · 183 万面双期珊瑚礁高程测算与 32s 电影巡游 | [在线测算 ↗](https://n0tanti.github.io/reef-atlas/) |
 | **[tideway](https://github.com/N0tANTi/tideway)** | 潮上来信 · 切浪 · Three.js 水城竖屏冲浪 15.25s 镜像水面与海豚同游 | [在线观看 ↗](https://n0tanti.github.io/tideway/) |
 | **[world-turtle](https://github.com/N0tANTi/world-turtle)** | 负星海 · 肚皮大陆之旅 · 36s 1080p60 零资产跨生态微缩大陆 | [在线观看 ↗](https://n0tanti.github.io/world-turtle/) |
 | **[vane-pass](https://github.com/N0tANTi/vane-pass)** | 赤锈矿海 · 云隙 · 40s 漫画描边高速飞行短片与可接管驾驶试玩 | [在线试飞 ↗](https://n0tanti.github.io/vane-pass/) |
@@ -130,7 +129,7 @@
 | **[cloud-village-film](https://github.com/N0tANTi/cloud-village-film)** | 天空之城 / 云上村落 · 19s Blender 水彩程序化短片与十轮教程 | [查看仓库 ↗](https://github.com/N0tANTi/cloud-village-film) |
 | **[rain-temple-wuxia](https://github.com/N0tANTi/rain-temple-wuxia)** | 雨过山寺 · Three.js 武侠水彩互动 Demo（拨竹槽引水上色） | [在线体验 ↗](https://n0tanti.github.io/rain-temple-wuxia/) |
 | **[painted-valley-sunset](https://github.com/N0tANTi/painted-valley-sunset)** | 绿野晚霞 · Three.js WebGL2 + GLSL3 手绘动画电影风格实时探索 | [在线探索 ↗](https://n0tanti.github.io/painted-valley-sunset/) |
-| **[ai-atelier-archive](https://github.com/N0tANTi/ai-atelier-archive)** | 个人全部 31 部作品、Prompt 卡片集与工程拆解总档案馆 | [note.archein.site ↗](https://note.archein.site/) |
+| **[ai-atelier-archive](https://github.com/N0tANTi/ai-atelier-archive)** | 个人全部 30 部作品、Prompt 卡片集与工程拆解总档案馆 | [note.archein.site ↗](https://note.archein.site/) |
 
 </details>
 
