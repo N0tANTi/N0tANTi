@@ -24,7 +24,7 @@
   </h3>
   <p>
     专注用 <strong>AI 协作 + 纯代码</strong> 做各种好玩的东西：浏览器直玩的 3D 沙盒、程序化海洋生态、横版机关解谜、漫画飞行、全息闪卡、掌机精密解剖与程序动画短片。<br/>
-    全部 <strong>30 个作品 & 26 个在线试玩</strong> 都整理在 <a href="https://note.archein.site/"><strong>note.archein.site</strong></a>，幕后实录同步发在抖音 <a href="https://www.douyin.com/user/MS4wLjABAAAA5OpdCtaQhQVxNgkldy5a3vQtL3M9ZDkiHWiAuQ6h4M-B2bXyy3axGM-Hn-BrsJ6z"><strong>@阿提笔记</strong></a>！
+    全部 <strong>32 个作品 & 28 个在线试玩</strong> 都整理在 <a href="https://note.archein.site/"><strong>note.archein.site</strong></a>，幕后实录同步发在抖音 <a href="https://www.douyin.com/user/MS4wLjABAAAA5OpdCtaQhQVxNgkldy5a3vQtL3M9ZDkiHWiAuQ6h4M-B2bXyy3axGM-Hn-BrsJ6z"><strong>@阿提笔记</strong></a>！
   </p>
 </div>
 
@@ -38,13 +38,13 @@
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://n0tanti.github.io/tideway/">
-        <img src="./assets/previews/tideway-cover.jpg" width="100%" alt="潮上来信 · 切浪" />
+      <a href="https://n0tanti.github.io/night-fishing-0217/">
+        <img src="./assets/previews/night-fishing-cover.jpg" width="100%" alt="夜钓 · 02:17 AM" />
       </a>
       <br />
-      <strong><a href="https://github.com/N0tANTi/tideway">🌊 潮上来信 · 切浪</a></strong>
+      <strong><a href="https://github.com/N0tANTi/night-fishing-0217">🌙 夜钓 · 02:17 AM</a></strong>
       <br />
-      <sub>水城竖屏冲浪 15.25s 连续镜头 · 镜像水面与海豚同游 · <a href="https://n0tanti.github.io/tideway/">去观看 ↗</a></sub>
+      <sub>像素海岸实时夜钓 · 蓝泪海浪、喂猫与 16 小节原创钢琴电台 · <a href="https://n0tanti.github.io/night-fishing-0217/">去夜钓 ↗</a></sub>
     </td>
     <td width="33.3%" valign="top">
       <a href="https://n0tanti.github.io/intertidal-waterscapes/">
@@ -97,11 +97,12 @@
 </table>
 
 <details>
-  <summary><strong>🎁 展开查看全部 30 个开源作品、硬件解剖与在线试玩图鉴</strong></summary>
+  <summary><strong>🎁 展开查看全部 32 个开源作品、硬件解剖与在线试玩图鉴</strong></summary>
   <br />
 
 | 作品 | 一句话介绍 | 直达 |
 | :--- | :--- | :--- |
+| **[night-fishing-0217](https://github.com/N0tANTi/night-fishing-0217)** | 夜钓 · 02:17 AM · 像素海岸实时夜钓、GLSL 蓝泪海浪、喂猫与原创钢琴电台 | [在线夜钓 ↗](https://n0tanti.github.io/night-fishing-0217/) |
 | **[tideway](https://github.com/N0tANTi/tideway)** | 潮上来信 · 切浪 · Three.js 水城竖屏冲浪 15.25s 镜像水面与海豚同游 | [在线观看 ↗](https://n0tanti.github.io/tideway/) |
 | **[world-turtle](https://github.com/N0tANTi/world-turtle)** | 负星海 · 肚皮大陆之旅 · 36s 1080p60 零资产跨生态微缩大陆 | [在线观看 ↗](https://n0tanti.github.io/world-turtle/) |
 | **[vane-pass](https://github.com/N0tANTi/vane-pass)** | 赤锈矿海 · 云隙 · 40s 漫画描边高速飞行短片与可接管驾驶试玩 | [在线试飞 ↗](https://n0tanti.github.io/vane-pass/) |
@@ -109,7 +110,7 @@
 | **[sunspan](https://github.com/N0tANTi/sunspan)** | 巡日桥 · Sunspan · 盐峡沙漠天文台横向机关解谜与原创配乐 | [在线闯关 ↗](https://n0tanti.github.io/sunspan/) |
 | **[sunpost](https://github.com/N0tANTi/windward-sanctuary/tree/main/scene/sunpost)** | 折光邮路 · 兔人邮差阿提日镜折光升桥、搭渡台投递星信 | [在线试玩 ↗](https://n0tanti.github.io/windward-sanctuary/sunpost/) |
 | **[butterfly-motion](https://github.com/N0tANTi/butterfly-motion)** | 《蝴蝶》· Python + ModernGL + GLSL 34.67s 微距程序动画与三版成片 | [下载成片 ↗](https://github.com/N0tANTi/butterfly-motion/releases/tag/v1.0.0) |
-| **[intertidal-waterscapes](https://github.com/N0tANTi/intertidal-waterscapes)** | 贝光 · 珍珠湾 & 碧潭 · 溪石 & 潮生 · 浅水生态三部曲（原创合成配乐） | [贝光 ↗](https://n0tanti.github.io/intertidal-waterscapes/beiguang/) · [碧潭 ↗](https://n0tanti.github.io/intertidal-waterscapes/bitan/) |
+| **[intertidal-waterscapes](https://github.com/N0tANTi/intertidal-waterscapes)** | 贝光 · 珍珠湾 & 碧潭 · 溪石 & 潮生 · 浅水生态三部曲（原创合成配乐） | [贝光 ↗](https://n0tanti.github.io/intertidal-waterscapes/beiguang/) · [碧潭 ↗](https://n0tanti.github.io/intertidal-waterscapes/bitan/) · [潮生 ↗](https://n0tanti.github.io/intertidal-waterscapes/chaosheng/) |
 | **[fogford & greenway & fox-spring](https://github.com/N0tANTi/windward-sanctuary)** | 雾谷渡口 / 越过青丘 / 狐与灵泉 · 手绘与墨线可行走 3D 场景展廊 | [实验展廊 ↗](https://n0tanti.github.io/windward-sanctuary/) |
 | **[flappy-4styles](https://github.com/N0tANTi/flappy-4styles)** | Flappy Bird 四大引擎画风穿越（Python / Motion Canvas / Three.js / Blender） | [在线观看 ↗](https://n0tanti.github.io/flappy-4styles/) |
 | **[chainsaw-holo](https://github.com/N0tANTi/chainsaw-holo)** | 电锯人全息闪卡 · 拉波奇塔尾巴锯开锡纸卡包 + 4 种 WebGL2 全息工艺 | [去抽卡 ↗](https://n0tanti.github.io/chainsaw-holo/) |
@@ -129,7 +130,7 @@
 | **[cloud-village-film](https://github.com/N0tANTi/cloud-village-film)** | 天空之城 / 云上村落 · 19s Blender 水彩程序化短片与十轮教程 | [查看仓库 ↗](https://github.com/N0tANTi/cloud-village-film) |
 | **[rain-temple-wuxia](https://github.com/N0tANTi/rain-temple-wuxia)** | 雨过山寺 · Three.js 武侠水彩互动 Demo（拨竹槽引水上色） | [在线体验 ↗](https://n0tanti.github.io/rain-temple-wuxia/) |
 | **[painted-valley-sunset](https://github.com/N0tANTi/painted-valley-sunset)** | 绿野晚霞 · Three.js WebGL2 + GLSL3 手绘动画电影风格实时探索 | [在线探索 ↗](https://n0tanti.github.io/painted-valley-sunset/) |
-| **[ai-atelier-archive](https://github.com/N0tANTi/ai-atelier-archive)** | 个人全部 30 部作品、Prompt 卡片集与工程拆解总档案馆 | [note.archein.site ↗](https://note.archein.site/) |
+| **[ai-atelier-archive](https://github.com/N0tANTi/ai-atelier-archive)** | 个人全部 32 部作品、Prompt 卡片集与工程拆解总档案馆 | [note.archein.site ↗](https://note.archein.site/) |
 
 </details>
 

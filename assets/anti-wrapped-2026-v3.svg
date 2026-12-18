@@ -32,7 +32,7 @@
   <!-- Card 1: Hot Bubblegum Pink — CONTRIBUTIONS -->
   <rect x="44" y="130" width="292" height="172" rx="24" fill="#FF4FA3"/>
   <text x="68" y="160" fill="#0E0F12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="800" letter-spacing="1.2">CONTRIBUTIONS</text>
-  <text x="66" y="218" fill="#0E0F12" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="52" font-weight="900" letter-spacing="-2">1,588</text>
+  <text x="66" y="218" fill="#0E0F12" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="52" font-weight="900" letter-spacing="-2">1,797</text>
   <rect x="68.0" y="278" width="15" height="4" rx="4" fill="#C82370"/>
     <rect x="88.5" y="278" width="15" height="4" rx="4" fill="#C82370"/>
     <rect x="109.0" y="278" width="15" height="4" rx="4" fill="#C82370"/>
@@ -42,14 +42,14 @@
     <rect x="191.0" y="259" width="15" height="23" rx="4" fill="#C82370"/>
     <rect x="211.5" y="261" width="15" height="21" rx="4" fill="#C82370"/>
     <rect x="232.0" y="250" width="15" height="32" rx="4" fill="#C82370"/>
-    <rect x="252.5" y="248" width="15" height="34" rx="4" fill="#C82370"/>
-    <rect x="273.0" y="248" width="15" height="34" rx="4" fill="#C82370"/>
+    <rect x="252.5" y="260" width="15" height="22" rx="4" fill="#C82370"/>
+    <rect x="273.0" y="260" width="15" height="22" rx="4" fill="#C82370"/>
     <rect x="293.5" y="238" width="15" height="44" rx="4" fill="#0E0F12"/>
 
   <!-- Card 2: Warm Cream — LIVE 3D DEMOS -->
   <rect x="354" y="130" width="228" height="172" rx="24" fill="#F5F4F0"/>
   <text x="378" y="160" fill="#0E0F12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="800" letter-spacing="1.2">LIVE 3D DEMOS</text>
-  <text x="376" y="218" fill="#0E0F12" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="52" font-weight="900" letter-spacing="-2">26</text>
+  <text x="376" y="218" fill="#0E0F12" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="52" font-weight="900" letter-spacing="-2">28</text>
   <text x="378" y="242" fill="#52525B" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="700">playable in browser</text>
   <rect x="378" y="256" width="20" height="24" rx="5" fill="#0E0F12"/>
     <rect x="404" y="256" width="20" height="24" rx="5" fill="#0E0F12"/>
@@ -63,7 +63,7 @@
   <rect x="600" y="130" width="200" height="172" rx="24" fill="#C5B8FF"/>
   <text x="624" y="160" fill="#0E0F12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="800" letter-spacing="1.2">BEST MONTH</text>
   <text x="624" y="244" fill="#0E0F12" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="28" font-weight="900" letter-spacing="-0.6">December</text>
-  <text x="624" y="274" fill="#312E81" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="700">401 CONTRIBUTIONS</text>
+  <text x="624" y="274" fill="#312E81" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="700">614 CONTRIBUTIONS</text>
 
   <!-- Card 4: Electric Tangerine — BEST DAY -->
   <rect x="818" y="130" width="162" height="172" rx="24" fill="#FF6B1A"/>
@@ -75,7 +75,7 @@
   <rect x="998" y="130" width="148" height="172" rx="24" fill="#0E0F12"/>
   <text x="1020" y="160" fill="#A1A1AA" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="800" letter-spacing="1.2">REPOS</text>
   <path class="star" d="M1116 150 L1120 162 L1132 166 L1120 170 L1116 182 L1112 170 L1100 166 L1112 162 Z" fill="#FFFFFF"/>
-  <text x="1020" y="244" fill="#FFFFFF" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="46" font-weight="900" letter-spacing="-1">38</text>
+  <text x="1020" y="244" fill="#FFFFFF" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="46" font-weight="900" letter-spacing="-1">40</text>
   <text x="1020" y="274" fill="#A1A1AA" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="700">OPEN SOURCE</text>
 
   <!-- LANGUAGES + POWER LEVEL -->
